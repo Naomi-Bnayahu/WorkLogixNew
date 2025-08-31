@@ -10,7 +10,9 @@ namespace WorkLogixNew.Data
         {
         }
 
-        public DbSet<Detail> Details { get; set; } 
+        public DbSet<Detail> Details { get; set; }
+        public DbSet<Lead> Leads { get; set; }
+
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
